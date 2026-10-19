@@ -4,6 +4,7 @@ import Chevron from "@/components/Chevron";
 import Container from "@/components/Container";
 import PageIntro from "@/components/PageIntro";
 import PublicationEntry from "@/components/PublicationEntry";
+import PublicationMetricsScripts from "@/components/PublicationMetrics";
 import { publicationsByYear } from "@/data/publications";
 import { profileLinks } from "@/data/site";
 
@@ -47,6 +48,7 @@ export default function PublicationsPage() {
                     <PublicationEntry
                       key={publication.doi ?? publication.title}
                       publication={publication}
+                      showMetrics
                     />
                   ))}
               </div>
@@ -54,6 +56,8 @@ export default function PublicationsPage() {
           ))}
         </div>
       </Container>
+
+      <PublicationMetricsScripts />
     </>
   );
 }
