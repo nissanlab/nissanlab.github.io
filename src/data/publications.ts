@@ -32,6 +32,17 @@ export type Publication = {
 
 export const publications: Publication[] = [
   {
+    authors: ["N. Schwartz", "A. Nissan"],
+    title:
+      "An Analytical Model for the Spectral Induced Polarization of Metallic Particles Including Stern-Layer Polarization",
+    venue: "Journal of Geophysical Research: Solid Earth",
+    year: 2026,
+    volume: "131",
+    issue: "10",
+    articleNumber: "e2026JB035432",
+    doi: "10.1029/2026JB035432",
+  },
+  {
     authors: [
       "N. Galili",
       "S. M. Bernasconi",
