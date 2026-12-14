@@ -120,16 +120,6 @@ export const people: Person[] = [
     photo: "/images/people/itai-david.jpg",
   },
   {
-    id: "sharon-edweins",
-    name: "Sharon Edweins",
-    role: "MSc Student",
-    group: "msc",
-    research: "Microbial adaptation to environmental conditions in soil systems.",
-    email: "sharon.edweins@mail.huji.ac.il",
-    office: "Lubell Building, room 39",
-    photo: "/images/people/sharon-edweins.jpg",
-  },
-  {
     id: "asif-charazi",
     name: "Asif Charazi",
     role: "MSc Student",
@@ -140,7 +130,14 @@ export const people: Person[] = [
     office: "Lubell Building, room 39",
     photo: "/images/people/asif-charazi.jpg",
   },
-  // TODO: alumni. No former members were listed on the previous site.
+  {
+    id: "sharon-edweins",
+    name: "Sharon Edweins",
+    role: "MSc graduate, December 2026",
+    group: "alumni",
+    research: "Microbial adaptation to environmental conditions in soil systems.",
+    photo: "/images/people/sharon-edweins.jpg",
+  },
 ];
 
 export const peopleByGroup = (group: PersonGroup) => people.filter((p) => p.group === group);

@@ -117,7 +117,7 @@ export const researchThemes: ResearchTheme[] = [
     body: [
       "We fill containers with soil and keep them in climate chambers. Sensors measure the carbon dioxide, methane and nitrous oxide coming off them around the clock. Does watering with a different kind of water change what a soil gives off? What happens when temperature and moisture go up and down, as they do outdoors? When microbes are moved into a soil they have never lived in, do their communities end up alike? Isotope labelling tells us where the carbon came from.",
     ],
-    peopleIds: ["itai-david", "asif-charazi", "sharon-edweins", "tzuriel-levin"],
+    peopleIds: ["itai-david", "asif-charazi", "tzuriel-levin"],
     image: {
       src: "/images/research/mesocosm-gas-setup.jpg",
       alt: "Small glass jars of soil in a tray on a lab bench, each capped with fittings and connected by clear tubing to two stacked yellow cases, which are cabled to a grey LI-COR gas analyser.",
