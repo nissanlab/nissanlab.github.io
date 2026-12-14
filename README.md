@@ -115,7 +115,7 @@ before adding.
 `src/data/people.ts`. Set `group` to one of `pi`, `staff`, `postdoc`, `phd`,
 `msc`, `alumni` — sections appear in the order given by `groupOrder` and empty
 sections are skipped, so moving someone to `alumni` creates the Alumni section
-automatically.
+automatically. Alumni are listed as text only, without a portrait.
 
 Portraits: 4:5 ratio, about 800 × 1000 px, in `public/images/people/`, referenced
 as `photo: "/images/people/<file>.jpg"`. Omit `photo` and the card shows initials.

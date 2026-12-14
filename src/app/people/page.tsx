@@ -44,7 +44,7 @@ export default function PeoplePage() {
                         id={person.id}
                         className="scroll-mt-28 border-b border-line py-7"
                       >
-                        <PersonCard person={person} />
+                        <PersonCard person={person} portrait={id !== "alumni"} />
                       </div>
                     ))}
                   </div>

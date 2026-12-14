@@ -59,27 +59,34 @@ function Detail({ icon, children }: { icon: "mail" | "phone" | "pin" | "link"; c
 export default function PersonCard({
   person,
   featured = false,
+  portrait = true,
 }: {
   person: Person;
   /** The PI block: bigger portrait, more room for text. */
   featured?: boolean;
+  /** Set to false for a text-only card (alumni). */
+  portrait?: boolean;
 }) {
   return (
     <article
       className={
-        featured
-          ? "grid gap-6 sm:grid-cols-[minmax(0,260px)_1fr] sm:gap-10"
-          : "grid grid-cols-[96px_1fr] gap-4 sm:grid-cols-[120px_1fr] sm:gap-5"
+        !portrait
+          ? undefined
+          : featured
+            ? "grid gap-6 sm:grid-cols-[minmax(0,260px)_1fr] sm:gap-10"
+            : "grid grid-cols-[96px_1fr] gap-4 sm:grid-cols-[120px_1fr] sm:gap-5"
       }
     >
-      <Portrait
-        person={person}
-        className={
-          featured
-            ? "aspect-4/5 w-full rounded-media"
-            : "aspect-4/5 w-full rounded-[0.75rem]"
-        }
-      />
+      {portrait ? (
+        <Portrait
+          person={person}
+          className={
+            featured
+              ? "aspect-4/5 w-full rounded-media"
+              : "aspect-4/5 w-full rounded-[0.75rem]"
+          }
+        />
+      ) : null}
       <div className="min-w-0">
         <h3
           className={`font-bold tracking-tight text-text ${featured ? "text-2xl" : "text-[1.0625rem]"}`}

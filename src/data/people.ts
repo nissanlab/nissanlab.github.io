@@ -2,6 +2,7 @@
  * Lab members. To add someone: append an entry with the right `group`,
  * drop a portrait in public/images/people/ (4:5, ~800 × 1000 px) and point
  * `photo` at it. Omit `photo` and the directory renders initials instead.
+ * Alumni are listed as text only, so their `photo` is not shown.
  */
 
 export type PersonGroup = "pi" | "staff" | "postdoc" | "phd" | "msc" | "alumni";
